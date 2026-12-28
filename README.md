@@ -1,6 +1,6 @@
 # Zephyr
 
-![Zephyr logo](images/zephyr-logo.png)
+![Zephyr logo](images/zephyr-transparent.png)
 
 Upstream Betaflight links and status:
 

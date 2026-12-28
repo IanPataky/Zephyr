@@ -1,11 +1,10 @@
-![Betaflight](https://raw.githubusercontent.com/betaflight/.github/main/profile/images/bf_logo.svg#gh-light-mode-only)
-![Betaflight](https://raw.githubusercontent.com/betaflight/.github/main/profile/images/bf_logo_dark.svg#gh-dark-mode-only)
+# Zephyr
 
 [![Latest version](https://img.shields.io/github/v/release/betaflight/betaflight)](https://github.com/betaflight/betaflight/releases) [![Build](https://img.shields.io/github/actions/workflow/status/betaflight/betaflight/push.yml?branch=master)](https://github.com/betaflight/betaflight/actions/workflows/push.yml) [![License: GPL v3](https://img.shields.io/badge/License-GPLv3-blue.svg)](https://www.gnu.org/licenses/gpl-3.0) [![Join us on Discord!](https://img.shields.io/discord/868013470023548938)](https://discord.betaflight.com/invite)
 
-Betaflight is free, open-source flight control software for every kind of drone, from racing and freestyle to cinematic filming, long range, micros and wings. It exists so that every pilot, whatever they fly and whoever made their hardware, gets precise, predictable and reliable flight, and so that the knowledge behind it stays open to everyone.
+Zephyr is free, open-source flight control software for every kind of drone, from racing and freestyle to cinematic filming, long range, micros and wings. It exists so that every pilot, whatever they fly and whoever made their hardware, gets precise, predictable and reliable flight, and so that the knowledge behind it stays open to everyone.
 
-This repository holds the Betaflight firmware that runs on the flight controller.
+This repository holds the Zephyr firmware, a fork of Betaflight, that runs on the flight controller.
 
 ## Release Schedule
 
@@ -17,7 +16,7 @@ The requirements for pull requests adding new targets or modifying existing targ
 
 ## Features
 
-Betaflight has the following features:
+Zephyr has the following features:
 
 - Multi-color RGB LED strip support (each LED can be a different color using variable length WS2811 Addressable RGB strips - use for Orientation Indicators, Low Battery Warning, Flight Mode Status, Initialization Troubleshooting, etc)
 - DShot (150, 300 and 600), Multishot, Oneshot (125 and 42) and Proshot1000 motor protocol support
@@ -45,7 +44,7 @@ There's a dedicated [Discord server](https://discord.betaflight.com/invite) for 
 
 ## Betaflight Application
 
-To configure Betaflight you should use the [Betaflight App](https://app.betaflight.com). It is a progressive web app, so should always be the latest version.
+To configure Zephyr you should use the [Betaflight App](https://app.betaflight.com). It is a progressive web app, so should always be the latest version.
 
 ## Contributing
 
@@ -113,7 +112,7 @@ We have got a team of volunteer translators who do this work, but additional tra
 
 ## Hardware Issues
 
-We fix Betaflight. Manufacturers support their hardware. Pilots own their builds.
+We fix Zephyr. Manufacturers support their hardware. Pilots own their builds.
 
 - The Betaflight team fixes bugs in the firmware, the Betaflight App and the cloud build, and maintains the standards and guidelines.
 - Manufacturers support their hardware: design, config, documentation, faults, warranty and customer support.
@@ -123,12 +122,12 @@ Betaflight does not make or sell hardware. We work with many manufacturers, but 
 
 See [hardware support](https://betaflight.com/support) on betaflight.com for more on who looks after what.
 
-## Betaflight Releases
+## Upstream Betaflight Releases
 
-You can find our release [here](https://github.com/betaflight/betaflight/releases) on Github and we also have more detailed [release notes](https://www.betaflight.com/docs/category/release-notes) at [betaflight.com](https://www.betaflight.com).
+You can find upstream Betaflight's release [here](https://github.com/betaflight/betaflight/releases) on Github and we also have more detailed [release notes](https://www.betaflight.com/docs/category/release-notes) at [betaflight.com](https://www.betaflight.com).
 
 ## Open Source / Contributors
 
-Betaflight is software that is **open source** and is available free of charge without warranty to all users.
+Zephyr is software that is **open source** and is available free of charge without warranty to all users.
 
 For a complete list of contributors (past and present) see [Github](https://github.com/betaflight/betaflight/graphs/contributors).
